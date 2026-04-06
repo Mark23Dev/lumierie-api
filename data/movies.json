@@ -1,0 +1,18 @@
+[
+    {
+        "id": "31610d1c-a09f-439e-8dc9-1e8ced3b9128",
+        "title": "Inception",
+        "genre": "Sci-Fi",
+        "year": 2010,
+        "rating": 9,
+        "created_at": "2026-04-06T08:30:17.680232"
+    },
+    {
+        "id": "d9bd6252-31d1-4a79-97de-82f3926deac3",
+        "title": "F4 Thailand: Boys Over Flowers",
+        "genre": "Romance",
+        "year": 2021,
+        "rating": 7.9,
+        "created_at": "2026-04-06T08:39:59.791667"
+    }
+]
